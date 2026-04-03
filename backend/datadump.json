@@ -1,0 +1,943 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-03-03T08:02:11.678Z",
+    "user": 79,
+    "content_type": 9,
+    "object_id": "3",
+    "object_repr": "vvvv",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-03-03T08:02:18.103Z",
+    "user": 79,
+    "content_type": 9,
+    "object_id": "1",
+    "object_repr": "2025/26",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-03-03T08:03:08.114Z",
+    "user": 79,
+    "content_type": 10,
+    "object_id": "11",
+    "object_repr": "abbb (11111111)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yl7aon08invqbir8cozbiz9j19el8aae",
+  "fields": {
+    "session_data": ".eJxVjMsOgjAQAP9lz6Zh-16O3v2GZrstghpIKJyM_25IOOh1ZjJvSLxvY9pbXdNUoIdAcPmFmeVZ58OUB8_3Rckyb-uU1ZGo0zZ1W0p9Xc_2bzByG6GHTkyJDsNAxWDgnJ1Gb3zQTEKe0bsoGU3Q0VoUr4dsO2eZKglZKgifL-5iNyg:1vxKea:io85riPBWm7m-0Pc3tlDG3nW5dio-20NPmZJoAufTd0",
+    "expire_date": "2026-03-17T07:58:52.200Z"
+  }
+},
+{
+  "model": "users.user",
+  "pk": 79,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$9xT6icmautmuvAnnofM5ci$4aXtEgfznC1CPz72xtUndvFGUGsFv+GjmWVsXyjKWe8=",
+    "last_login": "2026-03-03T07:58:51.954Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "System",
+    "last_name": "Administrator",
+    "email": "admin@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:31:56.526Z",
+    "role": "ADMIN",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 80,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$rtEG2vNiNBVbXTmcPoqc6U$/2nKcHF5GuJ2lb4nrgkdhcNuLvbrDpVpn/rx176M30o=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "principal",
+    "first_name": "Abebe",
+    "last_name": "Bekele",
+    "email": "principal@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:31:58.636Z",
+    "role": "PRINCIPAL",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 81,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$xKbCq44bgl5cNL2faetzxL$oOs30TG7niQqq//YA2sKlQfgTztZR/Xgq0ZA83+hDLs=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "dept_head",
+    "first_name": "Tigist",
+    "last_name": "Haile",
+    "email": "depthead@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:00.172Z",
+    "role": "DEPARTMENT_HEAD",
+    "phone_number": null,
+    "department": "Natural Science",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 82,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$Js5sfJ5IJ4nPJfH6EhxIWH$4QhsHRDNxw7cIpzDuPlof9gg4GLyV7cA7KGfU6eiqpE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "teacher",
+    "first_name": "Dawit",
+    "last_name": "Mekonnen",
+    "email": "teacher@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:01.374Z",
+    "role": "TEACHER",
+    "phone_number": null,
+    "department": "Mathematics",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 83,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$EkRJCinlxM6R6y888ae225$lpbimdrNXA1jA3ER0D1ZejbZzlQMXRaeqyqCFm6LG8M=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "librarian",
+    "first_name": "Yosef",
+    "last_name": "Tadesse",
+    "email": "librarian@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:02.510Z",
+    "role": "LIBRARIAN",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 84,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ACesKsdgW9xyrj1u5irYoG$mkS3/mxdH4DMTB+20+JMCe9fnXebxwJESW4KATrDqbk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "registrar",
+    "first_name": "Hana",
+    "last_name": "Girma",
+    "email": "registrar@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:04.062Z",
+    "role": "REGISTRAR",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 85,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$q9zdnEGERQJHxDkEQhDcUd$8bTejwP6YciWf/4KeKo6GRqnxlKsyXG+X2ro1V7iRYI=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "parent",
+    "first_name": "Kebede",
+    "last_name": "Tesfaye",
+    "email": "parent@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:05.157Z",
+    "role": "PARENT",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 86,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$qSf8KZpgwb0T8e7NYwYSvY$ycIX65sUixvR7mfviCGZkrfcrbOpW8vpLwLUZiu+zl8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student",
+    "first_name": "Biniam",
+    "last_name": "Kebede",
+    "email": "student@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T07:32:06.429Z",
+    "role": "STUDENT",
+    "phone_number": null,
+    "department": "",
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 92,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$2ZXmY2iVGY3VcH96HfmAXp$LeP6pcvAJzvF2NM6hE9oRDmsLkEPhIVkQOpQv/wVrpk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "sisayabnet49@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T17:10:15.300Z",
+    "role": "PARENT",
+    "phone_number": "0936358253",
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 93,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$zU9kGAJDHRfbjlZNGJGHpi$w6ePBoLeI+gXYxcphphPMuWHkKFpkw12NPu8P6PYWUM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet1",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T17:10:16.828Z",
+    "role": "STUDENT",
+    "phone_number": null,
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 94,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$n2WTy3qeuCknxkZyui8oK3$nRyWE61fQgiNFatWEGhlVXQLusICGLKOqmK4PlMDw2A=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet2",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "sisayabnet49@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T17:57:34.464Z",
+    "role": "TEACHER",
+    "phone_number": "0936358253",
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 95,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$wzsQEXPCqbjwSwc5oXPrTb$hXIF1VUA0NimKUR8pzDePT0tIU2+C36mFj5ZjSRwPSY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet4",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "sisayabnet49@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T18:03:58.389Z",
+    "role": "TEACHER",
+    "phone_number": "0936358253",
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 98,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$XJ7vIdr7HFagamyBVBEaV6$x2AQRkatFmVQueLgsKab7kjClW6Dtfgjv6W2jy7vnwY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet5",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T18:35:18.786Z",
+    "role": "STUDENT",
+    "phone_number": null,
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.user",
+  "pk": 99,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$MVz5o3MPpvn24tl3gQPHie$rdWn/Os7sZdpX6g/rgG/xTCgBgodaH6SysJqdts2TNU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abnet7",
+    "first_name": "abnet",
+    "last_name": "sisay",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-03T19:24:56.757Z",
+    "role": "STUDENT",
+    "phone_number": null,
+    "department": null,
+    "profile_picture": "",
+    "bio": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "students.classroom",
+  "pk": 8,
+  "fields": {
+    "name": "9A",
+    "grade_level": "Grade 9",
+    "section": "A",
+    "homeroom_teacher": null,
+    "academic_year": "2025/26",
+    "capacity": 50
+  }
+},
+{
+  "model": "students.classroom",
+  "pk": 9,
+  "fields": {
+    "name": "10A",
+    "grade_level": "Grade 9",
+    "section": "A",
+    "homeroom_teacher": null,
+    "academic_year": "2025/26",
+    "capacity": 40
+  }
+},
+{
+  "model": "students.classroom",
+  "pk": 10,
+  "fields": {
+    "name": "10B",
+    "grade_level": "Grade 10",
+    "section": "B",
+    "homeroom_teacher": 94,
+    "academic_year": "2025/26",
+    "capacity": 50
+  }
+},
+{
+  "model": "students.student",
+  "pk": 31,
+  "fields": {
+    "user": 86,
+    "parent": 85,
+    "grade_level": "Grade 9",
+    "assigned_class": null,
+    "classroom": 8,
+    "student_id_number": "STU001",
+    "date_of_birth": null,
+    "gender": "M",
+    "enrollment_date": "2026-03-02",
+    "is_active": true
+  }
+},
+{
+  "model": "students.student",
+  "pk": 34,
+  "fields": {
+    "user": 93,
+    "parent": 92,
+    "grade_level": "Grade 9",
+    "assigned_class": "9A",
+    "classroom": null,
+    "student_id_number": "TH-2026-AS001",
+    "date_of_birth": "2025-01-16",
+    "gender": "M",
+    "enrollment_date": "2026-03-03",
+    "is_active": true
+  }
+},
+{
+  "model": "students.student",
+  "pk": 37,
+  "fields": {
+    "user": 98,
+    "parent": 92,
+    "grade_level": "Grade 10",
+    "assigned_class": "10B",
+    "classroom": 10,
+    "student_id_number": "TH-2026-AS002",
+    "date_of_birth": null,
+    "gender": "M",
+    "enrollment_date": "2026-03-03",
+    "is_active": true
+  }
+},
+{
+  "model": "students.student",
+  "pk": 38,
+  "fields": {
+    "user": 99,
+    "parent": 85,
+    "grade_level": "Grade 10",
+    "assigned_class": "10B",
+    "classroom": 10,
+    "student_id_number": "TH-2026-AS003",
+    "date_of_birth": "2026-03-17",
+    "gender": "M",
+    "enrollment_date": "2026-03-03",
+    "is_active": true
+  }
+},
+{
+  "model": "academics.academicyear",
+  "pk": 2,
+  "fields": {
+    "name": "abnet",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-10",
+    "is_current": false
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 1,
+  "fields": {
+    "name": "Mathematics",
+    "code": "MATH101",
+    "department": "Natural Science",
+    "credit_hours": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 2,
+  "fields": {
+    "name": "Physics",
+    "code": "PHYS101",
+    "department": "Natural Science",
+    "credit_hours": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 3,
+  "fields": {
+    "name": "Chemistry",
+    "code": "CHEM101",
+    "department": "Natural Science",
+    "credit_hours": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 4,
+  "fields": {
+    "name": "Biology",
+    "code": "BIOL101",
+    "department": "Natural Science",
+    "credit_hours": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 5,
+  "fields": {
+    "name": "English",
+    "code": "ENG101",
+    "department": "Language",
+    "credit_hours": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 6,
+  "fields": {
+    "name": "Amharic",
+    "code": "AMH101",
+    "department": "Language",
+    "credit_hours": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 7,
+  "fields": {
+    "name": "History",
+    "code": "HIST101",
+    "department": "Social Science",
+    "credit_hours": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 8,
+  "fields": {
+    "name": "Geography",
+    "code": "GEO101",
+    "department": "Social Science",
+    "credit_hours": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 9,
+  "fields": {
+    "name": "Civics",
+    "code": "CIV101",
+    "department": "Social Science",
+    "credit_hours": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.subject",
+  "pk": 10,
+  "fields": {
+    "name": "ICT",
+    "code": "ICT101",
+    "department": "Technology",
+    "credit_hours": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "academics.timetable",
+  "pk": 82,
+  "fields": {
+    "classroom": 10,
+    "subject": 6,
+    "teacher": null,
+    "day": "MON",
+    "start_time": "08:00:00",
+    "end_time": "08:45:00",
+    "room_number": "Computer Lab"
+  }
+},
+{
+  "model": "academics.timetable",
+  "pk": 83,
+  "fields": {
+    "classroom": 10,
+    "subject": 1,
+    "teacher": null,
+    "day": "TUE",
+    "start_time": "09:40:00",
+    "end_time": "10:25:00",
+    "room_number": "Science Lab"
+  }
+},
+{
+  "model": "academics.disciplinaryrecord",
+  "pk": 29,
+  "fields": {
+    "student": 37,
+    "issued_by": 82,
+    "severity": "WARNING",
+    "description": "bad",
+    "action_taken": "do it",
+    "date_issued": "2026-03-03T18:56:29.867Z",
+    "parent_notified": false
+  }
+},
+{
+  "model": "academics.disciplinaryrecord",
+  "pk": 30,
+  "fields": {
+    "student": 37,
+    "issued_by": 82,
+    "severity": "MINOR",
+    "description": "bad",
+    "action_taken": "bad",
+    "date_issued": "2026-03-03T18:57:48.576Z",
+    "parent_notified": false
+  }
+},
+{
+  "model": "academics.attendance",
+  "pk": 162,
+  "fields": {
+    "student": 31,
+    "date": "2026-03-03",
+    "status": "PRESENT",
+    "marked_by": 82
+  }
+},
+{
+  "model": "academics.grade",
+  "pk": 121,
+  "fields": {
+    "student": 31,
+    "subject": "Mathematics",
+    "subject_ref": null,
+    "score": 30.07,
+    "max_score": 100.0,
+    "semester": null,
+    "date_recorded": "2026-03-03",
+    "recorded_by": 82
+  }
+},
+{
+  "model": "academics.grade",
+  "pk": 122,
+  "fields": {
+    "student": 31,
+    "subject": "ICT",
+    "subject_ref": null,
+    "score": 89.0,
+    "max_score": 100.0,
+    "semester": null,
+    "date_recorded": "2026-03-03",
+    "recorded_by": 82
+  }
+},
+{
+  "model": "academics.grade",
+  "pk": 123,
+  "fields": {
+    "student": 31,
+    "subject": "Geography",
+    "subject_ref": null,
+    "score": 90.0,
+    "max_score": 100.0,
+    "semester": null,
+    "date_recorded": "2026-03-03",
+    "recorded_by": 82
+  }
+},
+{
+  "model": "academics.behaviornote",
+  "pk": 86,
+  "fields": {
+    "student": 37,
+    "teacher": 82,
+    "description": "good",
+    "date_recorded": "2026-03-03T18:56:14.464Z"
+  }
+},
+{
+  "model": "academics.teacherassignment",
+  "pk": 3,
+  "fields": {
+    "teacher": 82,
+    "classroom": 8,
+    "role": "HOMEROOM",
+    "subject": null,
+    "academic_year": null,
+    "assigned_by": 80,
+    "assigned_date": "2026-03-03T17:21:52.118Z",
+    "is_active": true
+  }
+},
+{
+  "model": "academics.teacherassignment",
+  "pk": 4,
+  "fields": {
+    "teacher": 94,
+    "classroom": 9,
+    "role": "COURSE",
+    "subject": 1,
+    "academic_year": null,
+    "assigned_by": 79,
+    "assigned_date": "2026-03-03T18:02:55.589Z",
+    "is_active": true
+  }
+},
+{
+  "model": "academics.teacherassignment",
+  "pk": 5,
+  "fields": {
+    "teacher": 82,
+    "classroom": 10,
+    "role": "COURSE",
+    "subject": 5,
+    "academic_year": null,
+    "assigned_by": 79,
+    "assigned_date": "2026-03-03T18:04:55.505Z",
+    "is_active": true
+  }
+},
+{
+  "model": "academics.gradesubjectplan",
+  "pk": 3,
+  "fields": {
+    "grade_level": "9",
+    "semester": "1",
+    "stream": "",
+    "academic_year": null,
+    "created_at": "2026-03-03T17:12:07.478Z",
+    "updated_at": "2026-03-03T17:12:07.478Z",
+    "subjects": [
+      6,
+      4,
+      3,
+      9,
+      5,
+      8,
+      7,
+      10,
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "communication.announcement",
+  "pk": 8,
+  "fields": {
+    "title": "nnnnnnnnnnnnnnnn",
+    "content": "nnnnnnnnnnnnnnnnnnnnnn",
+    "date_posted": "2026-03-03T17:13:58.926Z",
+    "author": 79
+  }
+},
+{
+  "model": "communication.event",
+  "pk": 7,
+  "fields": {
+    "title": "bbbbbbbbbbbbbbbbbbbb",
+    "description": "bbbbbbbbbbbbbbbbbbbbbb",
+    "date": "2026-03-11",
+    "time": "09:17:00",
+    "location": "School Compound",
+    "created_by": 79
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 53,
+  "fields": {
+    "sender": 80,
+    "recipient": 85,
+    "content": "nnnnnn",
+    "timestamp": "2026-03-03T17:16:03.117Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 54,
+  "fields": {
+    "sender": 80,
+    "recipient": 85,
+    "content": "mmmm",
+    "timestamp": "2026-03-03T17:16:10.010Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 55,
+  "fields": {
+    "sender": 80,
+    "recipient": 85,
+    "content": "mm",
+    "timestamp": "2026-03-03T17:16:12.138Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 56,
+  "fields": {
+    "sender": 85,
+    "recipient": 80,
+    "content": "nnnn",
+    "timestamp": "2026-03-03T17:17:18.496Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 57,
+  "fields": {
+    "sender": 85,
+    "recipient": 80,
+    "content": "bbbb",
+    "timestamp": "2026-03-03T17:17:24.015Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 58,
+  "fields": {
+    "sender": 82,
+    "recipient": 85,
+    "content": "new",
+    "timestamp": "2026-03-03T18:56:40.907Z",
+    "is_read": false
+  }
+},
+{
+  "model": "communication.message",
+  "pk": 59,
+  "fields": {
+    "sender": 82,
+    "recipient": 92,
+    "content": "new",
+    "timestamp": "2026-03-03T18:57:27.593Z",
+    "is_read": false
+  }
+},
+{
+  "model": "library.librarybook",
+  "pk": 16,
+  "fields": {
+    "title": "abnet",
+    "author": "abnet new",
+    "isbn": "12234",
+    "category": "abnet sisay",
+    "publisher": null,
+    "publish_year": null,
+    "total_copies": 1,
+    "available_copies": 1,
+    "shelf_location": null,
+    "added_by": 83,
+    "date_added": "2026-03-03T21:04:06.366Z"
+  }
+},
+{
+  "model": "library.librarybook",
+  "pk": 17,
+  "fields": {
+    "title": "abnet",
+    "author": "abnet avbet",
+    "isbn": "1234556",
+    "category": "abnet6 a",
+    "publisher": null,
+    "publish_year": null,
+    "total_copies": 100,
+    "available_copies": 100,
+    "shelf_location": null,
+    "added_by": 83,
+    "date_added": "2026-03-03T21:04:37.081Z"
+  }
+},
+{
+  "model": "library.bookloan",
+  "pk": 43,
+  "fields": {
+    "book": 16,
+    "student": 31,
+    "issued_by": 83,
+    "borrow_date": "2026-03-03",
+    "due_date": "2026-03-12",
+    "return_date": "2026-03-03",
+    "status": "RETURNED"
+  }
+},
+{
+  "model": "library.bookloan",
+  "pk": 44,
+  "fields": {
+    "book": 17,
+    "student": 31,
+    "issued_by": 83,
+    "borrow_date": "2026-03-03",
+    "due_date": "2026-03-12",
+    "return_date": "2026-03-03",
+    "status": "RETURNED"
+  }
+},
+{
+  "model": "library.bookloan",
+  "pk": 45,
+  "fields": {
+    "book": 16,
+    "student": 34,
+    "issued_by": 83,
+    "borrow_date": "2026-03-04",
+    "due_date": "2026-03-25",
+    "return_date": "2026-03-04",
+    "status": "RETURNED"
+  }
+}
+]
